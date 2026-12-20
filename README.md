@@ -32,3 +32,16 @@ ping -c 3 192.168.56.10
 
 - **Enumeração de portas e versões:**
   ![Scan Nmap no Metasploitable 2](images/02-nmap-scan.png)
+
+## Wordlists Utilizadas
+
+Os arquivos de teste ficam na pasta `wordlists/` do repositório:
+
+- `wordlists/users.txt`: lista de usuários para testes controlados de autenticação.
+- `wordlists/passwords.txt`: lista de senhas comuns/fracas para validação em laboratório.
+
+- **Lista de usuários:**
+  ![Wordlist de usuários](images/01-wordlist-users.png)
+
+- **Lista de senhas:**
+  ![Wordlist de senhas](images/02-wordlist-password.png)
