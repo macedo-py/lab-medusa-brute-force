@@ -25,5 +25,10 @@ ip addr show eth0
 ping -c 3 192.168.56.10
 ```
 
-![Teste de conectividade com ping](images/01-ping-metasploitable.png)
-![Scan Nmap no Metasploitable 2](images/02-ping-metasploitable.png)
+## Evidências de Execução
+
+- **Conectividade com o alvo:**
+  ![Teste de conectividade com ping](images/01-ping-metasploitable.png)
+
+- **Enumeração de portas e versões:**
+  ![Scan Nmap no Metasploitable 2](images/02-nmap-scan.png)
